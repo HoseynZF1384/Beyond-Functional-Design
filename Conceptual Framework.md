@@ -1,46 +1,110 @@
-
-
 # Conceptual Framework
 
-## 1. Core Concept
+## 1. Central Concept: Unprogrammed Space
 
-This research explores the conceptual role of unprogrammed space in small-scale environments and its relationship with function-oriented spatial design, flexibility, and adaptability.
+This research examines unprogrammed space as an intentional spatial resource in small-scale environments.
 
-## 2. Functional Design
+Unprogrammed space refers to an intentionally preserved, accessible, and physically usable area that is not permanently assigned to a predefined activity.
 
-Functional design organizes space around predefined functions, intended activities, and practical requirements. While this approach can support clarity and efficiency in spatial organization, an exclusively function-oriented perspective may limit the potential for alternative or spontaneous uses.
+It is not necessarily an empty space. Rather, its defining characteristic is the freedom it provides users to determine how the area can be used.
 
-## 3. Unprogrammed Space
+## 2. Spatial Autonomy
 
-Unprogrammed space refers, within the context of this research, to spatial areas whose uses are not entirely predetermined by a specific function or activity.
+Spatial autonomy represents a central dimension of this research.
 
-Such spaces may provide opportunities for diverse, spontaneous, and changing forms of use.
+It refers to the freedom of users to determine how they use available space and engage in activities that may not have been anticipated during the design process.
 
-## 4. Spatial Flexibility
+Unprogrammed space is considered a potential means of supporting this autonomy.
 
-Spatial flexibility concerns the potential of a space to accommodate different activities, arrangements, or patterns of use without necessarily requiring fundamental physical transformation.
+## 3. Related Spatial Concepts
 
-Unprogrammed space is conceptually considered in relation to this potential.
+### 3.1. Spatial Flexibility
 
-## 5. Adaptability
+Spatial flexibility concerns the ability to use an environment for different purposes or modify its organization.
 
-Adaptability refers to the capacity of spatial environments to respond to changing circumstances, requirements, and patterns of use over time.
+It is related to unprogrammed space but is not identical to it.
 
-The research considers unprogrammed space as a conceptual aspect of spatial adaptability.
+### 3.2. Privacy
 
-## 6. Conceptual Relationships
+Privacy refers to the ability to maintain personal boundaries and regulate interactions with others.
 
-The conceptual framework considers the relationships among:
+### 3.3. Personalization
 
-- Functional design and predetermined spatial uses
-- Unprogrammed space and less predetermined uses
-- Spatial flexibility and the accommodation of different activities
-- Adaptability and changing spatial requirements
+Personalization concerns the ability to express individual preferences and identity through the arrangement and appearance of a space.
 
-These concepts are examined in relation to small-scale environments.
+These three concepts are interconnected but should not be treated as interchangeable.
 
-## 7. Scope
+## 4. Physical Characteristics of Unprogrammed Space
 
-This document presents a conceptual framework associated with the research article.
+The usefulness of unprogrammed space depends not only on its surface area but also on its physical configuration.
 
-It does not constitute an empirical model, a measured assessment, or a validated causal framework.
+The research identifies the following assessment dimensions:
+
+- Dimensions and proportions
+- Geometric configuration
+- Location relative to furniture and functional elements
+- Accessibility
+- Spatial continuity
+- Presence of physical obstacles
+
+An unoccupied area may still be unsuitable for spontaneous activities if its dimensions, configuration, or accessibility are inadequate.
+
+## 5. Opportunities for Spontaneous Activities
+
+Unprogrammed space may provide opportunities for activities that are not included in the predefined functional program.
+
+Examples discussed in the research include:
+
+- Walking
+- Stretching
+- Physical exercise
+- Moving objects
+- Other spontaneous activities
+
+These examples illustrate the potential uses of unprogrammed space rather than representing experimentally verified outcomes.
+
+## 6. Spatial Efficiency and Human Autonomy
+
+The research questions the assumption that spatial efficiency should be evaluated exclusively through the number of functions accommodated within a limited area.
+
+It proposes considering two complementary dimensions:
+
+- Accommodation of predefined functions
+- Preservation of opportunities for spontaneous activities and user autonomy
+
+The absence of a permanent functional assignment does not necessarily indicate wasted space.
+
+## 7. Application to the Metabolic Calibration Chamber (MCC)
+
+The Metabolic Calibration Chamber (MCC) serves as the case for conceptual and critical design assessment.
+
+The proposed assessment considers:
+
+- Availability of accessible unprogrammed space
+- Dimensions and proportions
+- Geometric configuration
+- Location in relation to functional elements
+- Accessibility and continuity
+- Independence from permanent functional assignment
+
+A detailed architectural floor plan and dimensional information would be necessary for a comprehensive assessment.
+
+## 8. Research Scope and Limitations
+
+This framework represents the conceptual arguments developed in the original research article.
+
+The proposed relationships and hypotheses have not been empirically validated.
+
+The research does not claim that unprogrammed space automatically produces psychological well-being or guarantees spatial autonomy.
+
+Further investigation, including full-scale spatial assessment and user-based research, would be necessary to evaluate these propositions.
+
+## 9. Conceptual Summary
+
+The central argument can be summarized as follows:
+
+Unprogrammed Space → Opportunities for Spontaneous Activities → Potential Support for Spatial Autonomy
+
+The relationship is influenced by the physical characteristics, accessibility, and configuration of the available space.
+
+This framework emphasizes that successful small-scale spatial design should accommodate both anticipated functions and activities determined by users themselves.
