@@ -1,4 +1,3 @@
-
 # Beyond Functional Design: The Importance of Unprogrammed Space
 
 **A Conceptual Research Project**
@@ -7,32 +6,65 @@
 
 ## Overview
 
-This project explores the conceptual importance of unprogrammed space in small-scale environments, examining its relationship with functional design, spatial flexibility, and adaptability.
+This repository presents a conceptual research project examining the importance of unprogrammed space in small-scale environments. The project explores how preserving accessible and physically usable areas without permanently assigning them to specific functions may support spontaneous activities and spatial autonomy.
 
-It questions the limitations of exclusively function-oriented spatial organization and considers the potential value of spaces that allow diverse, spontaneous, and less predetermined uses.
+The research also critically examines the spatial organization of the Metabolic Calibration Chamber (MCC) from the perspective of unprogrammed space.
 
 ## Research Focus
 
-- Functional design and spatial organization
-- Unprogrammed space
-- Spatial flexibility and adaptability
-- Small-scale environments
-- Conceptual approaches to environmental design
+This project addresses the following topics:
+
+- The concept and importance of unprogrammed space in small-scale environments.
+- The relationship between unprogrammed space and opportunities for spontaneous activities.
+- Physical characteristics influencing the usability of unprogrammed space, including dimensions, configuration, accessibility, location, and spatial continuity.
+- The relationship between unprogrammed space, spatial autonomy, spatial flexibility, privacy, and personalization.
+- A conceptual assessment of the Metabolic Calibration Chamber (MCC).
+- The relationship between spatial efficiency and the preservation of user-defined spatial opportunities.
 
 ## Original Article
 
-**Beyond Functional Design: The Importance of Unprogrammed Space in Small-Scale Environments**
+The original article is available on LinkedIn:
 
-- [Read the original article on LinkedIn](https://www.linkedin.com/pulse/beyond-functional-design-importance-unprogrammed-space-zoghi-fard-lfn1e)
-- [Read the PDF version](The%20article%20Beyond%20Functional%20Design%20The%20Importance%20of%20Unprogrammed%20Space.pdf)
+[Beyond Functional Design: The Importance of Unprogrammed Space in Small-Scale Environments](https://www.linkedin.com/pulse/beyond-functional-design-importance-unprogrammed-space-zoghi-fard-lfn1e)
 
-## Research Status
+The full article is also available in this repository as a PDF.
 
-Conceptual research and documentation.
+## Conceptual Framework
 
-## Author
-## Conceptual Framework Diagram
+The conceptual framework illustrates the relationship between unprogrammed space, opportunities for spontaneous activities, and potential support for spatial autonomy.
 
-![Conceptual Framework](Conceptual-Framework-Diagram.png)
+![Conceptual Framework Diagram](Conceptual-Framework-Diagram.png)
 
-Hossein Zoghi Fard
+### Conceptual Relationship
+
+Unprogrammed space may provide opportunities for spontaneous activities, potentially supporting spatial autonomy by allowing users to determine how available space is used.
+
+These opportunities may be influenced by physical characteristics such as:
+
+- Dimensions and proportions
+- Spatial configuration
+- Location relative to furniture and functional elements
+- Accessibility
+- Spatial continuity
+- Physical obstacles
+
+Spatial flexibility, privacy, and personalization are considered related but distinct concepts.
+
+<sub>This framework represents a conceptual proposition and has not been empirically validated.</sub>
+
+## Research Scope and Limitations
+
+This project is conceptual in nature and is based on literature review, conceptual analysis, and a critical examination of publicly available descriptions and visual materials related to the MCC.
+
+It does not include empirical measurements, full-scale spatial evaluation, or user surveys. Therefore, the proposed relationships should be interpreted as conceptual arguments rather than empirically established causal relationships.
+
+## Repository Contents
+
+- **The article Beyond Functional Design The Importance of Unprogrammed Space.pdf** — Full research article.
+- **Conceptual Framework.md** — Textual explanation of the conceptual framework.
+- **Conceptual-Framework-Diagram.png** — Visual representation of the conceptual framework.
+- **README.md** — Overview and documentation of the project.
+
+## Purpose
+
+The purpose of this project is to contribute to a broader understanding of spatial design by emphasizing that spatial efficiency should not be evaluated solely by the number of predefined functions accommodated within a space, but also by the opportunities it preserves for spontaneous activities and user autonomy.
