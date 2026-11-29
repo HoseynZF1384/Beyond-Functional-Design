@@ -33,7 +33,7 @@ The full article is also available in this repository as a PDF.
 
 The conceptual framework illustrates the relationship between unprogrammed space, opportunities for spontaneous activities, and potential support for spatial autonomy.
 
-![Conceptual Framework Diagram](Conceptual-Framework-Diagram.png)
+![Conceptual Framework Diagram](Unprogrammed%20Space%20Conceptual%20Framework.png)
 
 ### Conceptual Relationship
 
@@ -62,7 +62,7 @@ It does not include empirical measurements, full-scale spatial evaluation, or us
 
 - **The article Beyond Functional Design The Importance of Unprogrammed Space.pdf** — Full research article.
 - **Conceptual Framework.md** — Textual explanation of the conceptual framework.
-- **Conceptual-Framework-Diagram.png** — Visual representation of the conceptual framework.
+- **Unprogrammed Space Conceptual Framework.png** — Visual representation of the conceptual framework.
 - **README.md** — Overview and documentation of the project.
 
 ## Purpose
