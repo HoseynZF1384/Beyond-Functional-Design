@@ -31,5 +31,8 @@ It questions the limitations of exclusively function-oriented spatial organizati
 Conceptual research and documentation.
 
 ## Author
+## Conceptual Framework Diagram
+
+![Conceptual Framework](Conceptual-Framework-Diagram.png)
 
 Hossein Zoghi Fard
