@@ -1,3 +1,4 @@
+
 # Beyond Functional Design: The Importance of Unprogrammed Space
 
 **A Conceptual Research Project**
@@ -22,18 +23,8 @@ It questions the limitations of exclusively function-oriented spatial organizati
 
 **Beyond Functional Design: The Importance of Unprogrammed Space in Small-Scale Environments**
 
-[Read the original article on LinkedIn](https://www.linkedin.com/pulse/beyond-functional-design-importance-unprogrammed-space-zoghi-fard-lfn1e)
-
-## Project Objectives
-
-- Document the original research.
-- Develop and organize its conceptual framework.
-- Provide supporting diagrams and visual materials.
-- Maintain a structured record of the research and its development.
-
-## Repository Contents
-
-This repository will include research documentation, conceptual materials, figures, and references related to the project.
+- [Read the original article on LinkedIn](https://www.linkedin.com/pulse/beyond-functional-design-importance-unprogrammed-space-zoghi-fard-lfn1e)
+- [Read the PDF version](The%20article%20Beyond%20Functional%20Design%20The%20Importance%20of%20Unprogrammed%20Space.pdf)
 
 ## Research Status
 
